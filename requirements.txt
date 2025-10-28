@@ -1,0 +1,10 @@
+langchain
+pdf2image
+pypdf
+openpyxl
+faiss-cpu
+sentence-transformers
+streamlit
+rouge-score
+langchain-community
+langchain-text-splitters

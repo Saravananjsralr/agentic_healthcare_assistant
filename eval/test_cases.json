@@ -1,0 +1,12 @@
+[
+  {
+    "query": "What medications does Rebeca Nagle take?",
+    "expected_context": ["Magnesium and Vitamin B2 migraines, COC", "PCOS, migraines"],
+    "expected_answer": "Rebeca Nagle takes Magnesium and Vitamin B2 for migraines, and combined oral contraceptive for PCOS and migraines."
+  },
+  {
+    "query": "Summarize Ramesh Kulkarni's latest checkup.",
+    "expected_context": ["routine checkup with a history of hypertension", "Vitals are stable", "lifestyle modifications", "Routine labs"],
+    "expected_answer": "Ramesh Kulkarni's checkup showed stable vitals and ongoing hypertension management, with lifestyle modifications and routine labs advised."
+  }
+]
